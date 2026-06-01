@@ -1,0 +1,56 @@
+/* General Page Styling */
+body {
+    background-color: #f0f8ff; /* Light ocean breeze background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Clean modern font */
+    color: #2c3e50; /* Deep slate gray for easy-to-read text */
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Page Container */
+.page-container {
+    background-color: #ffffff; /* White background for the content card */
+    max-width: 800px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+/* Headings Styling */
+h1 {
+    color: #006699; /* Deep ocean blue */
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #008b8b; /* Sea green / Dark cyan */
+    font-size: 1.8rem;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/* Paragraph Styling */
+p {
+    line-height: 1.6;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* Image Section Styling */
+.image-section {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.sea-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    /* Keeps the image hidden or safely sized until you add a source link */
+    display: block; 
+    margin: 0 auto;
+}
